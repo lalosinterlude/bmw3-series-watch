@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 15:45",
-  "count": 15,
+  "updated": "2026-12-11 15:46",
+  "count": 14,
   "vehicles": {
     "STK58122": {
       "year": "2013",
@@ -25,14 +25,6 @@
       "row": "21",
       "first_seen": "2026-11-08",
       "gen": "F30"
-    },
-    "STK64465": {
-      "year": "2011",
-      "model": "3 SERIES",
-      "stock": "STK64465",
-      "row": "30",
-      "first_seen": "2026-06-28",
-      "gen": "E90"
     },
     "STK64518": {
       "year": "2006",
